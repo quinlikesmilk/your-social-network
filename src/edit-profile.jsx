@@ -290,7 +290,7 @@ function EditProfile() {
 
           <hr />
 
-          <h3>Customize your background 🎨</h3>
+          <h3>Customize your background</h3>
 
           <label>
             Background type
